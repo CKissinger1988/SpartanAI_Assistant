@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C# build artifacts
+*.exe
+*.pdb
+*.dll
+build/
+dist/
+*.spec
+
+# User-specific configuration and secrets
+.env
+.spartanai/
+temp_test_config/
+temp_test_memory/
+temp_test_plugins/
+token.pickle
+credentials.json
+ms_token.bin
+temp_audio.mp3
+
+# External plugins (cloned from git)
+src/core/plugins_external/
+
+# OS-specific
+.DS_Store
+Thumbs.db
