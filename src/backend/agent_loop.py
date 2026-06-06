@@ -74,6 +74,7 @@ class AgentCore:
         tools.extend(get_smart_home_tools())
         tools.extend(get_hw_tools())
         tools.extend(get_setup_tools())
+        tools.extend(get_pi_network_tools())
         
         # Load external plugins
         tools.extend(self.plugin_manager.load_external_tools())
@@ -173,3 +174,4 @@ Thought: {{agent_scratchpad}}"""
             error_msg = f"An error occurred during processing: {str(e)}"
             print(error_msg)
             return error_msg
+r_msg
