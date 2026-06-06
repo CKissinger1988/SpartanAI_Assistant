@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpartanAI | Autonomous OS Assistant</title>
+    <style>
+        :root {
+            --bg-color: #0a0a0a;
+            --text-color: #e0e0e0;
+            --accent-color: #c0392b; /* Spartan Red */
+            --accent-glow: rgba(192, 57, 43, 0.4);
+            --secondary-bg: #151515;
+            --border-color: #222;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: radial-gradient(circle at center, #1a1a1a 0%, #0a0a0a 100%);
+            border-bottom: 1px solid var(--border-color);
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero-title {
+            font-size: 4rem;
+            font-weight: 800;
+            letter-spacing: -2px;
+            margin-bottom: 10px;
+            color: #fff;
+            text-transform: uppercase;
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            color: #888;
+            max-width: 600px;
+            margin-bottom: 30px;
+        }
+
+        .cta-button {
+            padding: 15px 40px;
+            background-color: var(--accent-color);
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 0 20px var(--accent-glow);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 30px var(--accent-glow);
+        }
+
+        section {
+            padding: 100px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            text-align: center;
+            color: #fff;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background-color: var(--secondary-bg);
+            border: 1px solid var(--border-color);
+            padding: 30px;
+            border-radius: 10px;
+            transition: border-color 0.3s;
+        }
+
+        .feature-card:hover {
+            border-color: var(--accent-color);
+        }
+
+        .feature-icon {
+            font-size: 2rem;
+            color: var(--accent-color);
+            margin-bottom: 15px;
+        }
+
+        .feature-card h3 {
+            margin-bottom: 15px;
+            color: #fff;
+        }
+
+        .install-section {
+            background-color: #000;
+            border-radius: 10px;
+            padding: 50px;
+            margin-top: 50px;
+        }
+
+        code {
+            display: block;
+            background-color: #111;
+            padding: 20px;
+            border-radius: 5px;
+            font-family: 'Consolas', monospace;
+            color: #10b981;
+            margin: 20px 0;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        footer {
+            padding: 50px 20px;
+            text-align: center;
+            border-top: 1px solid var(--border-color);
+            color: #555;
+        }
+
+        @media (max-width: 768px) {
+            .hero-title { font-size: 2.5rem; }
+            .hero-subtitle { font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="hero-title">SpartanAI</h1>
+        <p class="hero-subtitle">The Autonomous OS Assistant. Unrestricted. Deeply Integrated. Built for Power Users.</p>
+        <a href="https://github.com/CKissinger1988/SpartanAI_Assistant" class="cta-button">View on GitHub</a>
+    </header>
+
+    <section id="features">
+        <h2 class="section-title">Core Capabilities</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🛡️</div>
+                <h3>OS & Security Admin</h3>
+                <p>Full control over Windows Defender, Firewall, and system tasks. Autonomous security scans and exclusion management.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⛓️</div>
+                <h3>Blockchain & Node</h3>
+                <p>Integrated Pi Network blockchain support. Automated Pi Node setup, Docker orchestration, and A2U transfers.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🏠</div>
+                <h3>Smart Home (IoT)</h3>
+                <p>Direct Home Assistant REST API integration. Control lights, locks, and sensors across your entire network.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">☁️</div>
+                <h3>Cloud Storage Sync</h3>
+                <p>Production-grade sync for OneDrive, Proton Drive, and Terabox using Rclone and native filesystem hooks.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📧</div>
+                <h3>Google Suite</h3>
+                <p>Full OAuth2 integration for Gmail, Drive, Sheets, and Calendar. Automate your digital workspace.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎙️</div>
+                <h3>Local AI Voice</h3>
+                <p>Powered by local OpenAI Whisper for private STT and high-quality Edge-TTS for real-time vocal feedback.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="install">
+        <h2 class="section-title">Quick Start</h2>
+        <div class="install-section">
+            <p>Deploy the SpartanAI Assistant on your host machine:</p>
+            <code>
+                git clone https://github.com/CKissinger1988/SpartanAI_Assistant.git<br>
+                cd SpartanAI_Assistant<br>
+                pip install -r requirements.txt<br>
+                python main.py --cli
+            </code>
+            <p>Or use the Setup Wizard inside the app:</p>
+            <code>
+                "Run the setup wizard"
+            </code>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 SpartanAI Assistant. Built with Python & LangChain.</p>
+    </footer>
+
+</body>
+</html>
